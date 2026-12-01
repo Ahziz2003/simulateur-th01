@@ -11,9 +11,9 @@ function dessus(cv) {
     T = S.tr,
     c = Math.cos(T.yaw),
     s = Math.sin(T.yaw);
-  const k = Math.max(3 * dpr, Math.min((H * 0.6) / 15, W / 30)),
+  const k = Math.max(3 * dpr, Math.min((H * 0.72) / 22, W / 30)),
     cx = W / 2,
-    cy = H * 0.62;
+    cy = H * 0.74;
   const st = Math.max(2, Math.round(3 * dpr)),
     gw = Math.ceil(W / st),
     gh = Math.ceil(H / st);
